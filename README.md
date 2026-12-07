@@ -236,7 +236,7 @@ Finance-Analytics-Transaction-Risk-Monitoring/
 Interested in discussing the analysis, methodology, or Data Analyst opportunities? You can reach me through the channels below.
 
 <!-- Replace the placeholders with your actual public profile URLs before publishing. -->
-**LinkedIn:** www.linkedin.com/in/raghvendra-poojary
+**LinkedIn:** www.linkedin.com/in/raghvendra-poojaryy
 **GitHub:** https://github.com/raghvendra-poojary  
 **Email (optional):** raghu.poojary1102@gmail.com
 
